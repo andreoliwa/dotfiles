@@ -417,6 +417,10 @@ matches:
     replace: what the fuck
     trigger: wtf
     word: true
+  - propagate_case: true
+    replace: what the hell
+    trigger: wth
+    word: true
   - replace: Christmas
     trigger: xmas
     word: true
